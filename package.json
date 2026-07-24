@@ -1,0 +1,12 @@
+{
+  "name": "levelup-lounge-lottery",
+  "version": "1.0.0",
+  "description": "Level up Lounge 会場QRエントリー＆ルーレット抽選アプリ（依存パッケージなし）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
